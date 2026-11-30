@@ -12,14 +12,14 @@ Focused on designing, developing, integrating, deploying, and maintaining reliab
 
 ## Engineering Focus
 
-- Software Architecture & System Design
-- Full-Stack Software Development
-- IT Infrastructure & System Administration
-- Cloud Computing, DevOps & CI/CD
-- Networking & System Security
-- IoT, System Integration & Automation
-- System Maintenance & Technical Support
-- Automated Testing & Code Quality
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/architecture-dark.svg"><img src="assets/icons/architecture-light.svg" width="16" height="16" alt=""></picture> Software Architecture & System Design<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/development-dark.svg"><img src="assets/icons/development-light.svg" width="16" height="16" alt=""></picture> Full-Stack Software Development<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/infrastructure-dark.svg"><img src="assets/icons/infrastructure-light.svg" width="16" height="16" alt=""></picture> IT Infrastructure & System Administration<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cloud-dark.svg"><img src="assets/icons/cloud-light.svg" width="16" height="16" alt=""></picture> Cloud Computing, DevOps & CI/CD<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/network-dark.svg"><img src="assets/icons/network-light.svg" width="16" height="16" alt=""></picture> Networking & System Security<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/iot-dark.svg"><img src="assets/icons/iot-light.svg" width="16" height="16" alt=""></picture> IoT, System Integration & Automation<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/support-dark.svg"><img src="assets/icons/support-light.svg" width="16" height="16" alt=""></picture> System Maintenance & Technical Support<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/quality-dark.svg"><img src="assets/icons/quality-light.svg" width="16" height="16" alt=""></picture> Automated Testing & Code Quality
 
 ---
 

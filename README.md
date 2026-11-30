@@ -11,11 +11,3 @@ An internal IT support application with a FastAPI and PostgreSQL backend and an 
 **Python · FastAPI · PostgreSQL · SQLAlchemy · C# · Avalonia · Docker**
 
 In development: desktop screens currently use sample data while API integration continues.
-
-### [Merely](https://github.com/AriTeilWork/LMA_Merely)
-
-A .NET MAUI application with a Markdown editor, local notes stored in SQLite and weather forecasts from Open-Meteo.
-
-**C# · .NET MAUI · SQLite · REST APIs**
-
-In development: task planning, timers and assistant features are on the roadmap.

@@ -1,6 +1,6 @@
 # Hi, I'm Yevhenii Nazarov
 
-Based in Vaasa, Finland. Currently completing my Bachelor of Engineering degree in Software Engineering at VAMK.
+Currently completing my Bachelor of Engineering degree in Software Engineering at VAMK.
 
 I work across the entire system lifecycle, from architecture and software development to infrastructure, deployment, integration, and operations.
 

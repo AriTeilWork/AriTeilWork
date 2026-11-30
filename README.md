@@ -1,12 +1,8 @@
 # Hi, I'm Yevhenii Nazarov
 
-**Full-Stack Software & Systems Engineer**
-
-System Architecture · IT Infrastructure · Cloud & DevOps · Networking · IoT & Automation
-
 Based in Vaasa, Finland. Currently completing my Bachelor of Engineering degree in Software Engineering at VAMK.
 
-Focused on designing, developing, integrating, deploying, and maintaining reliable, secure, and scalable software systems and IT infrastructure.
+I work across the entire system lifecycle, from architecture and software development to infrastructure, deployment, integration, and operations.
 
 ---
 
@@ -27,7 +23,7 @@ Focused on designing, developing, integrating, deploying, and maintaining reliab
 
 ## Selected Projects
 
-- **[Kissatalo IoT Platform](https://gitlab.com/kissatalo_iot/Kissatalo_IoT_Project_CAT_IOT)** — Edge-to-cloud IoT monitoring, secure telemetry processing, and system integration.
-- **Data Synthesis** — Data analytics, processing, and visualization platform.
-- **[TETRA](https://gitlab.com/tetra_project/TETRA_Project)** — Full-stack software development, system integration, and cloud deployment.
-- **[Company Brain](https://github.com/AriTeilWork/Company_Brain)** — IT support and centralized information management platform.
+- **[Kissatalo IoT Platform](https://gitlab.com/kissatalo_iot/Kissatalo_IoT_Project_CAT_IOT)** — Edge-to-cloud IoT monitoring.
+- **Data Synthesis** — Data analytics and visualization.
+- **[TETRA](https://gitlab.com/tetra_project/TETRA_Project)** — Full-stack development and cloud deployment.
+- **[Company Brain](https://github.com/AriTeilWork/Company_Brain)** — IT support and information management platform.

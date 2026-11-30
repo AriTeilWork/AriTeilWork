@@ -10,4 +10,3 @@ An internal IT support application with a FastAPI and PostgreSQL backend and an 
 
 **Python · FastAPI · PostgreSQL · SQLAlchemy · C# · Avalonia · Docker**
 
-In development: desktop screens currently use sample data while API integration continues.

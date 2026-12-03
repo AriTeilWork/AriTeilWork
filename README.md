@@ -1,23 +1,6 @@
 # Hi, I'm Yevhenii Nazarov
 
-Currently completing my Bachelor of Engineering degree in Software Engineering at VAMK.
-
-I work across the entire system lifecycle, from architecture and software development to infrastructure, deployment, integration, and operations.
-
----
-
-## Engineering Focus
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/architecture-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/architecture-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/architecture-light.svg" width="16" height="16" alt=""></picture>&nbsp; Software Architecture &amp; System Design<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/development-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/development-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/development-light.svg" width="16" height="16" alt=""></picture>&nbsp; Full-Stack Software Development<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/infrastructure-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/infrastructure-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/infrastructure-light.svg" width="16" height="16" alt=""></picture>&nbsp; IT Infrastructure &amp; System Administration<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/cloud-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/cloud-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/cloud-light.svg" width="16" height="16" alt=""></picture>&nbsp; Cloud Computing, DevOps &amp; CI/CD<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/network-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/network-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/network-light.svg" width="16" height="16" alt=""></picture>&nbsp; Networking &amp; System Security<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/iot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/iot-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/iot-light.svg" width="16" height="16" alt=""></picture>&nbsp; IoT, System Integration &amp; Automation<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/support-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/support-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/support-light.svg" width="16" height="16" alt=""></picture>&nbsp; System Maintenance &amp; Technical Support<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/quality-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/quality-light.svg"><img src="https://raw.githubusercontent.com/AriTeilWork/AriTeilWork/main/assets/icons/quality-light.svg" width="16" height="16" alt=""></picture>&nbsp; Automated Testing &amp; Code Quality
-</p>
+I’m finishing my Software Engineering degree at VAMK. I build backend services and enjoy working on the whole system, from getting data off a device to deploying the software that makes it useful.
 
 ---
 

@@ -8,3 +8,5 @@ I work across the entire system lifecycle, from architecture and software develo
 - **[Data Synthesis](https://gitlab.com/data-synthesis/data-synthesis-public)** — Procurement analytics platform that validates Excel workbooks and turns them into role-specific dashboards, with results traceable to the original records.
 - **[TETRA](https://gitlab.com/tetra_project/TETRA_Project)** — Gamified learning platform with a React frontend, a Spring Boot backend, role-based access, and Kubernetes deployment. [Architecture write-up](https://energiaa.vamk.fi/en/blogs/tetra-project-part-3-the-architecture-behind-the-application/)
 - **[Company Brain](https://github.com/AriTeilWork/Company_Brain)** — IT support platform with a planned AI assistant that uses RAG to answer questions and cite the relevant support guides and service agreements.
+
+More projects on [GitLab](https://gitlab.com/AriTeilWork).
